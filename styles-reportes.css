@@ -11,7 +11,9 @@
 }
 
 /* JdJP UI v1: navegación visible y accionable también en móvil. */
-.reportes-header .jdjp-portal-short{display:none}
+.reportes-header .jdjp-portal-link{gap:8px;white-space:nowrap}
+.reportes-header .jdjp-portal-icon{display:block;width:21px;height:21px;flex:0 0 21px}
+.reportes-header .jdjp-portal-label{display:inline}
 .reportes-header .jdjp-portal-link,.reportes-header .account-trigger{min-height:44px;min-width:44px;flex:none}
 .reportes-header .account-trigger:focus-visible,.reportes-header .jdjp-portal-link:focus-visible{outline:3px solid var(--jp-blue);outline-offset:2px}
 @media(max-width:720px){
@@ -22,9 +24,9 @@
   .reportes-header .reportes-identity span{display:none}
   .reportes-header .reportes-header-logo{width:36px;height:36px;flex:0 0 36px}
   .reportes-header .reportes-header-actions{gap:6px}
-  .reportes-header .jdjp-portal-link{display:inline-flex;padding:0 9px;font-size:13px;white-space:nowrap}
-  .reportes-header .jdjp-portal-full{display:none}
-  .reportes-header .jdjp-portal-short{display:inline}
+  .reportes-header .jdjp-portal-link{display:inline-flex;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;gap:0;justify-content:center}
+  .reportes-header .jdjp-portal-label{display:none}
+  .reportes-header .jdjp-portal-icon{width:22px;height:22px;flex-basis:22px}
   .reportes-header .account-trigger{width:44px;height:44px}
 }
 .report-menu-card:focus-visible{outline:3px solid var(--jp-blue);outline-offset:2px}

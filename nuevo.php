@@ -109,7 +109,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $error === '') {
 ?>
 <!doctype html>
 <html lang="es-MX">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nuevo reporte</title><link rel="stylesheet" href="/reportes/styles.css?v=20261207-jdjp-ui-v1"><link rel="stylesheet" href="/reportes/styles-sections.css?v=20260917-mail-1"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nuevo reporte</title><link rel="stylesheet" href="/reportes/styles.css?v=20261207-jdjp-ui-v2"><link rel="stylesheet" href="/reportes/styles-sections.css?v=20260917-mail-1"></head>
 <body>
 <?php reportes_render_header($user); ?>
 <main class="shell reportes-main">
