@@ -20,7 +20,7 @@ function reportes_render_header(array $user): void
         <div class="reportes-header-context">Consulta y seguimiento de reportes</div>
 
         <div class="reportes-header-actions">
-          <a class="header-action" href="/">Regresar al portal</a>
+          <a class="header-action jdjp-portal-link" href="/" aria-label="Regresar al portal"><span class="jdjp-portal-full">Regresar al portal</span><span class="jdjp-portal-short" aria-hidden="true">Portal</span></a>
           <details class="account-menu">
             <summary class="account-trigger" aria-label="Abrir menú de usuario" title="<?= $name ?>">
               <svg viewBox="0 0 24 24" aria-hidden="true">

@@ -1,0 +1,5 @@
+# Piloto JdJP UI v1 — Reportes
+
+Rama de revisión, sin despliegue. Basada en revision/interfaz-portal-20261207. El encabezado conserva identidad, sesión y permisos; el acceso al portal debe ser visible a 320–1920 px. Destino explícito de regreso desde Nuevo y Gestionar: Mis reportes. Colores existentes: azul #225b8a, café #3a1109, dorado #fdbb2d, fondo #f7f5f0. Controles del encabezado de al menos 44 px, foco visible y sin desbordamiento horizontal. El CSS del repositorio styles-reportes.css se publica como styles.css mediante el workflow puente de Portal-Interno-JJP; actualizar la versión de caché en las tres vistas.
+
+No se modifica lógica de reportes, permisos, Graph, datos, adjuntos ni notificaciones. Antes de fusionar: validar navegación y formulario/adjuntos/roles con datos sintéticos en entorno aislado; comparar pantallas reales en escritorio y móvil. No ejecutar POST ni enviar correos a producción durante QA. No publicar mediante el workflow puente de main hasta aprobación expresa.

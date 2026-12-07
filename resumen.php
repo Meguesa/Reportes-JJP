@@ -122,7 +122,7 @@ function resumen_render_rows(array $items, string $emptyMessage): void
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>Resumen | Reportes</title>
-  <link rel="stylesheet" href="/reportes/styles.css?v=20260918-summary-1">
+  <link rel="stylesheet" href="/reportes/styles.css?v=20261207-jdjp-ui-v1">
   <link rel="stylesheet" href="/reportes/styles-sections.css?v=20261009-menu-1">
 </head>
 <body>
