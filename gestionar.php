@@ -162,7 +162,7 @@ $isCapillas = strcasecmp($area, 'Capillas') === 0;
 
   <main class="shell reportes-main">
     <section class="report-menu" aria-label="Módulos de Reportes">
-      <a class="report-menu-card" href="/reportes/resumen.php"><strong>Resumen</strong><small>Indicadores, filtros y seguimiento.</small></a>
+      <a class="report-menu-card" href="/reportes/resumen.php"><strong>← Regresar a Reportes</strong><small>Indicadores, filtros y seguimiento.</small></a>
       <a class="report-menu-card" href="/reportes/nuevo.php"><strong>Nuevo reporte</strong><small>Registrar una incidencia.</small></a>
     </section>
 

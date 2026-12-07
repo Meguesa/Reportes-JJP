@@ -113,7 +113,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $error === '') {
 <body>
 <?php reportes_render_header($user); ?>
 <main class="shell reportes-main">
-  <section class="report-menu"><a class="report-menu-card" href="/reportes/resumen.php"><strong>Resumen</strong><small>Indicadores, filtros y seguimiento.</small></a><a class="report-menu-card is-active" href="/reportes/nuevo.php"><strong>Nuevo reporte</strong><small>Registrar una incidencia.</small></a></section>
+  <section class="report-menu"><a class="report-menu-card" href="/reportes/resumen.php"><strong>← Regresar a Reportes</strong><small>Indicadores, filtros y seguimiento.</small></a><a class="report-menu-card is-active" href="/reportes/nuevo.php"><strong>Nuevo reporte</strong><small>Registrar una incidencia.</small></a></section>
   <section class="create-card"><div class="create-heading"><span class="reportes-kicker">Captura</span><h2>Nuevo reporte</h2></div>
   <?php if ($error !== ''): ?><div class="form-error"><?= htmlspecialchars($error, ENT_QUOTES, 'UTF-8') ?></div><?php endif; ?>
   <?php if ($error === '' || $_SERVER['REQUEST_METHOD'] === 'POST'): ?>
